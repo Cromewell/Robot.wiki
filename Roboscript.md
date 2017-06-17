@@ -14,4 +14,5 @@ Look here for a working example of a Roboscript: [example](https://github.com/Cr
 | esc | Presses escape key |
 | tab | Presses tab key |
 | string | the following keys will be pressed |
+| stringN | the following keys will be pressed and a new line added at the end|
 | delay | waits for a specified amount of millis  |
