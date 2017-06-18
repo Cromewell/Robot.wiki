@@ -5,6 +5,7 @@ Look here for a working example of a Roboscript: [example 1](https://github.com/
 | --- | --- |
 | gui | Presses windows key |
 | enter | Presses enter key |
+| ctrl| Presses ctrl key |
 | alt | Presses alt key |
 | shift | Presses shift key |
 | space | Presses enter key |
