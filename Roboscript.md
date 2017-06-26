@@ -1,7 +1,7 @@
 Look here for a working example of a Roboscript: [example 1](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/test.txt)   [example mouse 2](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/mouseTest.txt)
 
 
-| Command | Description |
+| ^2 Command | Description |
 | --- | --- |
 | **gui** | Presses windows key |
 | **enter** | Presses enter key |
