@@ -24,4 +24,4 @@ Look here for a working example of a Roboscript: \
 | **delay** _100_ | Waits for a specified amount of millis (here: 100ms) |
 | **mouse** _100 200_ | Sets the mouse position to a given x and y  (here: x=100, y=200) |
 | **mouseD** _100 200_ | Drags the mouse from the current location to the new one (here: x=100, y=200) |
-| **clicker** _1000 50_| Clicks the left mouse button a given amount in a specified delay (here: 1000 times and 50ms delay afgter each click |
+| **clicker** _1000 50_| Clicks the left mouse button a given amount in a specified delay (here: 1000 times and 50ms delay after each click |
