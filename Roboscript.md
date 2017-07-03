@@ -1,8 +1,8 @@
 Look here for a working example of a Roboscript: \
 [example 1 general](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/example.txt)   \
 [example 2 mouse](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/mouseTest.txt)   \
-[example 3 clicker](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/clickerTest.txt)
-
+[example 3 clicker](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/clickerTest.txt)\
+[example 4 loop](https://github.com/Cromewell/Robot/blob/master/out/artifacts/Robot_jar/loopTest.txt)
 
 
 | Command | Description |
@@ -25,3 +25,5 @@ Look here for a working example of a Roboscript: \
 | **mouse** _100 200_ | Sets the mouse position to a given x and y  (here: x=100, y=200) |
 | **mouseD** _100 200_ | Drags the mouse from the current location to the new one (here: x=100, y=200) |
 | **clicker** _1000 50_| Clicks the left mouse button a given amount in a specified delay (here: 1000 times and 50ms delay after each click |
+| **loop 5** | Loops the code between loop and end 5 times (loop or loop -1 for infinite loop) |
+| **end** | Singals the end of the loop |
