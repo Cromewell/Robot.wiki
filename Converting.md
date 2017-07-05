@@ -12,4 +12,4 @@ prompt> _java -jar Robot.jar path/to/robotScript -c2D_
 
 # _**Run Duckyscripts:**_
 
-prompt> _java -jar Robot.jar path/to/duckyScript **-rD_**
+prompt> _java -jar Robot.jar path/to/duckyScript **-rD**_
