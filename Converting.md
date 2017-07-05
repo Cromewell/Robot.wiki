@@ -5,4 +5,4 @@ Commands used to convert:
 
 Syntax for converting scripts:
 
-prompt> java -jar Robot.jar path/to/robotScript -c2D
+prompt> _java -jar Robot.jar path/to/robotScript -c2D_
