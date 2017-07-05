@@ -20,7 +20,7 @@ Look here for a working example of a Roboscript: \
 | **esc** | Presses escape key |
 | **tab** | Presses tab key |
 | **f1** | Presses f1 key |
-| **...** |  |
+| **...** | ... |
 | **f12** | Presses f12 key |
 | **capslock** | Presses capslock key |
 | **delete** | Presses delete key |
